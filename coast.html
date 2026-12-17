@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>另存为 · 海边的一天</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/coast-CV6TcOV9.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/Story-DXxwcQIs.js">
+  <link rel="stylesheet" crossorigin href="./assets/coast-D7pbG0bs.css">
+</head>
+<body>
+<main id="desktop">
+  <section id="game" class="win">
+    <header><i data-icon="pet"></i><strong>另存为　/　第五章　你好，世界</strong><button id="restart">重新选盘</button></header>
+    <div id="sea">
+      <canvas id="world"></canvas>
+      <div id="place">东岸　·　灯塔</div>
+      <canvas id="map" width="240" height="300" aria-label="海岸路线图"></canvas>
+      <div id="bubble"><b>钱串</b><span id="voice">我在等你选两张软盘。</span></div>
+      <div id="intro" class="win">
+        <header><i data-icon="disc"></i>今天想带上什么？</header>
+        <div class="sheet">
+          <h1>海边的一天</h1>
+          <p>我翻出抽屉里的三张软盘。驱动器只有两个槽，剩下的那一段，钱串说它可以自己想起来。</p>
+          <div id="disks"></div>
+          <div class="row"><span id="slots"></span><button id="start" class="primary">和钱串出发 →</button></div>
+        </div>
+      </div>
+      <div id="loading">正在打开「另存为」…</div>
+    </div>
+    <footer><span>WASD 移动　E 回忆　点击右侧地名带路　拖动转向　滚轮缩放</span><button id="camera">镜头归位</button></footer>
+  </section>
+  <aside class="win">
+    <header><i data-icon="heart"></i><strong>钱串的对话框</strong><small id="link">正在连接…</small></header>
+    <div id="tools">
+      <section>
+        <div class="row"><b id="count">海边回忆　0 / 3</b><span id="trust"></span></div>
+        <div id="spots"></div>
+      </section>
+      <div id="log" role="log" aria-live="polite"></div>
+      <div id="options"></div>
+      <section id="commands">
+        <form><input id="message" placeholder="对钱串说…" maxlength="64" autocomplete="off" aria-label="对钱串说"><button class="primary">发送</button></form>
+      </section>
+      <div id="status"><span id="path">等待软盘</span><button id="leave" class="primary" hidden>收好回忆 →</button></div>
+    </div>
+  </aside>
+</main>
+</body></html>
